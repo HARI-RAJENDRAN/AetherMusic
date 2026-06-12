@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local yt-dlp binaries
+bin/yt-dlp.exe
+bin/yt-dlp
+
+# Temp files created during transcode
+bin/cover_*.jpg
+bin/temp_*.mp3
+
+# Log files
+*.log
+.gemini/
+
+# OS metadata
+.DS_Store
+Thumbs.db
